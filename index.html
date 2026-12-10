@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Efe'den Dudu'ya | Özür Sayfası 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Poppins,sans-serif;
+  min-height:100vh;
+  color:#702c50;
+  background:
+    radial-gradient(circle at 10% 10%,rgba(255,255,255,.75) 0 2px,transparent 3px),
+    radial-gradient(circle at 80% 25%,rgba(255,255,255,.6) 0 2px,transparent 3px),
+    linear-gradient(135deg,#ff9fc7,#ffd1e4 48%,#ffadd0);
+  background-size:110px 110px,150px 150px,100% 100%;
+  overflow-x:hidden;
+}
+body:before,body:after{
+  content:"";
+  position:fixed;width:260px;height:260px;border-radius:50%;
+  background:rgba(255,255,255,.12);filter:blur(10px);z-index:-1;
+}
+body:before{top:-90px;left:-70px}.body:after{bottom:-100px;right:-80px}
+
+header{
+  min-height:170px;padding:28px 5% 35px;text-align:center;position:relative;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:9px;padding:9px 18px;border-radius:30px;
+  background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.7);
+  box-shadow:0 8px 25px rgba(154,43,91,.12);font-weight:600;
+}
+.badge .mini-heart{font-size:22px}
+h1{font-family:Pacifico,cursive;color:#fff;text-shadow:0 4px 18px rgba(121,37,78,.25);font-size:clamp(32px,5vw,62px);line-height:1.15;margin-top:18px}
+.subtitle{color:#fff;font-size:15px;margin-top:10px;opacity:.95}
+
+.layout{width:min(1400px,94%);margin:auto;display:grid;grid-template-columns:220px 1fr;gap:20px;padding-bottom:50px}
+.sidebar{
+  position:sticky;top:18px;height:max-content;padding:16px;border-radius:28px;
+  background:rgba(255,255,255,.48);backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,.8);box-shadow:0 15px 45px rgba(120,31,76,.13)
+}
+.kitty{
+  width:125px;height:125px;margin:3px auto 15px;position:relative;
+  background:#fff;border-radius:46% 46% 43% 43%;box-shadow:0 8px 20px rgba(130,40,80,.12);
+  border:3px solid #f2a2c5;
+}
+.kitty:before,.kitty:after{content:"";position:absolute;top:45px;width:9px;height:9px;background:#54263d;border-radius:50%}
+.kitty:before{left:35px}.kitty:after{right:35px}
+.kitty .nose{position:absolute;left:58px;top:59px;width:11px;height:8px;background:#f2a11c;border-radius:50%}
+.kitty .bow{position:absolute;right:-9px;top:8px;width:42px;height:34px}
+.bow:before,.bow:after{content:"";position:absolute;width:25px;height:29px;background:#f05a99;border:2px solid #c94379}
+.bow:before{left:0;border-radius:80% 20% 80% 20%;transform:rotate(15deg)}
+.bow:after{right:0;border-radius:20% 80% 20% 80%;transform:rotate(-15deg)}
+.bow i{position:absolute;z-index:2;left:15px;top:9px;width:13px;height:13px;border-radius:50%;background:#ffd0e4}
+.menu{display:flex;flex-direction:column;gap:9px}
+.menu button{
+  border:0;background:rgba(255,255,255,.55);padding:13px;border-radius:16px;
+  color:#9d3769;font:600 13px Poppins;cursor:pointer;text-align:left;transition:.25s;
+}
+.menu button:hover,.menu button.active{transform:translateX(4px);background:#fff;box-shadow:0 8px 18px rgba(180,54,104,.12)}
+.private{font-size:10px;text-align:center;color:#a64b76;margin:15px 5px 3px}
+
+main{display:flex;flex-direction:column;gap:20px}
+.card{
+  background:rgba(255,255,255,.57);backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,.85);border-radius:30px;
+  box-shadow:0 18px 55px rgba(123,35,76,.13);padding:30px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+.letter h2{font-family:Pacifico,cursive;color:#d74482;font-size:31px;margin-bottom:18px}
+.letter p{font-size:15px;line-height:1.9;margin-bottom:12px}
+.signature{font-family:Pacifico,cursive;color:#e94b8d;font-size:22px;margin-top:18px}
+.heart-box{
+  min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:25px;
+}
+.big-heart{
+  width:210px;height:190px;position:relative;transform:rotate(-45deg);margin:35px 0 45px;
+  background:linear-gradient(145deg,#ff7eb4,#ed3f83);
+  border-radius:22px;box-shadow:0 15px 35px rgba(202,44,105,.28);
+}
+.big-heart:before,.big-heart:after{content:"";position:absolute;width:210px;height:190px;background:inherit;border-radius:50%}
+.big-heart:before{top:-105px;left:0}.big-heart:after{left:105px;top:0}
+.big-heart span{position:absolute;z-index:3;transform:rotate(45deg);width:180px;left:18px;top:78px;color:#fff;font-family:Pacifico;font-size:22px;line-height:1.5}
+
+.buttons{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn{border:0;border-radius:18px;padding:14px 22px;font:600 14px Poppins;cursor:pointer;transition:.25s}
+.yes{background:linear-gradient(90deg,#f04d8c,#ff77aa);color:#fff;box-shadow:0 8px 20px rgba(230,54,121,.25)}
+.no{background:#fff;color:#d0447c;border:1px solid #f3b4cf}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+
+.music-card{display:flex;align-items:center;gap:16px;padding:17px 20px}
+.music-icon{font-size:32px}.music-info{flex:1}.music-info strong{display:block;color:#d23d78}.music-info small{color:#9a5474}
+.progress{height:6px;background:#f4bdd3;border-radius:10px;margin-top:10px;overflow:hidden}
+.progress i{display:block;width:34%;height:100%;background:#e94a88;border-radius:10px}
+.play{width:50px;height:50px;border-radius:50%;border:0;background:#f15a96;color:white;font-size:19px;cursor:pointer}
+
+.section-title{font-family:Pacifico;color:#d74482;font-size:27px;margin-bottom:20px;text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.memory{
+  min-height:170px;border-radius:22px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;
+  position:relative;overflow:hidden;background:linear-gradient(145deg,#ffb5d3,#fff0f6);
+  border:1px solid rgba(255,255,255,.8);cursor:pointer;transition:.25s;
+}
+.memory:hover{transform:translateY(-5px) rotate(-1deg)}
+.memory .emoji{font-size:62px;position:absolute;top:20px;left:50%;transform:translateX(-50%)}
+.memory strong{font-size:14px;color:#a72d63}.memory small{color:#b05b7d;margin-top:3px}
+
+#ozur,#soz{scroll-margin-top:20px}
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.promise-item{text-align:center;background:rgba(255,255,255,.5);border-radius:20px;padding:20px}
+.promise-item b{display:block;color:#d13d79;margin:7px 0}.promise-item span{font-size:30px}
+
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.count-box{background:#fff;border-radius:17px;padding:14px;text-align:center}
+.count-box b{font-size:25px;color:#df477f;display:block}.count-box small{color:#a65c7c}
+
+footer{text-align:center;color:#fff;font-size:12px;padding:20px}
+.floating{position:fixed;pointer-events:none;font-size:20px;animation:float 8s linear infinite;opacity:.7}
+@keyframes float{0%{transform:translateY(110vh) rotate(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-15vh) rotate(360deg);opacity:0}}
+.toast{
+ position:fixed;left:50%;bottom:28px;transform:translate(-50%,120px);
+ background:#fff;color:#b42f68;padding:15px 22px;border-radius:18px;box-shadow:0 15px 40px rgba(120,30,70,.22);
+ font-weight:600;z-index:20;transition:.4s;text-align:center;max-width:90%;
+}
+.toast.show{transform:translate(-50%,0)}
+
+@media(max-width:950px){
+ .layout{grid-template-columns:1fr}.sidebar{position:relative;top:0}.menu{display:grid;grid-template-columns:repeat(3,1fr)}
+ .kitty{width:90px;height:90px}.kitty:before,.kitty:after{top:32px}.kitty:before{left:25px}.kitty:after{right:25px}.kitty .nose{left:41px;top:42px}
+ .hero-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+ header{min-height:145px;padding-top:20px}.layout{width:95%}.card{padding:20px;border-radius:24px}
+ .menu{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr 1fr}.promise{grid-template-columns:1fr}
+ .counter{grid-template-columns:repeat(2,1fr)}.big-heart{width:165px;height:150px}.big-heart:before,.big-heart:after{width:165px;height:150px}
+ .big-heart:before{top:-83px}.big-heart:after{left:83px}.big-heart span{width:150px;left:8px;top:62px;font-size:18px}
+}
+</style>
+</head>
+<body>
+
+<div class="floating" style="left:8%;animation-delay:0s">💗</div>
+<div class="floating" style="left:24%;animation-delay:2s">🎀</div>
+<div class="floating" style="left:49%;animation-delay:4s">💕</div>
+<div class="floating" style="left:73%;animation-delay:1s">🌸</div>
+<div class="floating" style="left:90%;animation-delay:5s">💖</div>
+
+<header>
+  <div class="badge"><span class="mini-heart">🎀</span> Efe'den Duru'suna, kalpten 💗</div>
+  <h1>Sana Özür Dilemek İçin<br>Bu Sayfayı Yaptım</h1>
+  <p class="subtitle">Çünkü bazen kelimeler yetmez... Ben de kalbimden bir sayfa yaptım.</p>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="kitty"><div class="bow"><i></i></div><div class="nose"></div></div>
+    <nav class="menu">
+      <button onclick="go('anasayfa')">🏠 Ana Sayfa</button>
+      <button onclick="go('ozur')">💗 Kalbimdekiler</button>
+      <button onclick="go('anilar')">🖼️ Anılarımız</button>
+      <button onclick="go('mektup')">💌 Özür Mektubum</button>
+      <button onclick="go('soz')">🎁 Sana Sözüm</button>
+      <button onclick="go('affet')">⭐ Özel Bir Şey</button>
+    </nav>
+    <div class="private">Bu sayfa sadece Duru busuşuma özel 🎀</div>
+  </aside>
+
+  <main id="anasayfa">
+
+    <section class="hero-grid" id="ozur">
+      <article class="card letter">
+        <h2>💗 Bitanem Busuşum,</h2>
+        <p>Seni kırdığım için çok ama çok özür dilerim.</p>
+        <p>Bazen seni çok üzdüğümün cidden sonuna kadar farkına varıyor7m  Seni üzmek hiçbir zaman istediğim bir şey değil.Sen benim bususumsunnn</p>
+        <p>Sen benim aşkıkımmm   iyi ki varsın. Senin gülüşün, sesin her zerrene kurban olayım senin.</p>
+        <p> Lütfen beni affet. Tek istediğim, tekrar o güzel gülüşünü görebilmek.Ben senin tatlı açkıkınım dimiiiiiii</p>
+        <p class="signature">Seni çok seviyorum duduşim dudum. 💕<br>— Efe</p>
+      </article>
+
+      <article class="card heart-box" id="affet">
+        <div class="big-heart"><span>Beni Affeder misin<br>Busuşum? 💗</span></div>
+        <div class="buttons">
+          <button class="btn yes" onclick="forgive()">💗 Evet, Affediyorum</button>
+          <button class="btn no" id="noBtn" onclick="notYet()">💔 Şimdi Affetmem</button>
+        </div>
+        <p style="font-size:12px;margin-top:13px;color:#a65b7b">Cevabın ne olursa olsun, seni saygıyla dinleyeceğim. Ama kalbimin tek isteği affın... 🥺</p>
+      </article>
+    </section>
+
+    <section class="card music-card">
+      <div class="music-icon">🎵</div>
+      <div class="music-info">
+        <strong>Bizim Şarkımız</strong>
+        <small>Sen Varsın Diye — Piano</small>
+        <div class="progress"><i id="progress"></i></div>
+      </div>
+      <button class="play" id="playBtn" onclick="toggleMusic()">▶</button>
+    </section>
+
+    <section class="card" id="anilar">
+      <h2 class="section-title">🌸 En Güzel Anılarımız 🌸</h2>
+      <div class="gallery">
+        <div class="memory" onclick="memory('İlk konuşmamız')"><div class="emoji">💬</div><strong>İlk Konuşmamız</strong><small>Her şeyin başladığı güzel an.</small></div>
+        <div class="memory" onclick="memory('İlk buluşmamız')"><div class="emoji">🧸</div><strong>İlk Buluşmamız</strong><small>Kalbimin daha hızlı attığı gün.</small></div>
+        <div class="memory" onclick="memory('O mutlu gün')"><div class="emoji">🌷</div><strong>O Mutlu Gün</strong><small>Birlikte güldüğümüz anlar.</small></div>
+        <div class="memory" onclick="memory('Seni seviyorum')"><div class="emoji">🎀</div><strong>Seni Seviyorum</strong><small>Bu iki kelime hiçbir zaman değişmeyecek.</small></div>
+      </div>
+    </section>
+
+    <section class="card" id="mektup">
+      <h2 class="section-title">💌 Özür Mektubum</h2>
+      <div style="max-width:850px;margin:auto;background:rgba(255,255,255,.55);border:1px dashed #ef91b7;border-radius:22px;padding:26px">
+        <p style="line-height:2;margin-bottom:14px"><b>Güzel sevgilim, bitanem Duru'm,</b></p>
+        <p style="line-height:2;margin-bottom:14px">Bu sayfayı hazırlarken sana söylemek istediğim tek bir şey vardı: <b>özür dilerim.</b> Seni kırdığım, üzdüğüm veya kendini kötü hissetmene sebep olduğum her an için gerçekten pişmanım.</p>
+        <p style="line-height:2;margin-bottom:14px">Sana sadece “özür dilerim” deyip geçmek istemiyorum. Hatalarımı fark etmek, seni dinlemek ve aynı şeyi tekrar yaşamamanız için elimden geleni yapmak istiyorum.</p>
+        <p style="line-height:2;margin-bottom:14px">Sen benim için sıradan biri değilsin. Gülüşünü, sesini, bana olan bakışını ve beraber geçirdiğimiz küçücük anları bile çok seviyorum.</p>
+        <p style="line-height:2;margin-bottom:14px">Kalbini kırdıysam, kalbini yeniden kazanmak için sabırla uğraşacağım. Bana kızgın olsan bile duygularına saygı duyuyorum.</p>
+        <p style="line-height:2;margin-bottom:0"><b>İyi ki varsın Duru. Seni çok seviyorum. 💗</b><br><span style="font-family:Pacifico;color:#e64b8b;font-size:21px">Efe</span></p>
+      </div>
+    </section>
+
+    <section class="card" id="soz">
+      <h2 class="section-title">🎁 Sana Sözüm</h2>
+      <div class="promise">
+        <div class="promise-item"><span>👂</span><b>Seni Dinleyeceğim</b><small>Duygularını küçümsemeden, gerçekten anlamaya çalışacağım.</small></div>
+        <div class="promise-item"><span>🤍</span><b>Sana Saygı Duyacağım</b><small>Kızgın olduğunda bile alanına ve hislerine saygı göstereceğim.</small></div>
+        <div class="promise-item"><span>🌷</span><b>Daha İyi Olacağım</b><small>Sadece sözle değil, davranışlarımla da göstereceğim.</small></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">💞 Seni Seviyorum Süremiz</h2>
+      <p style="text-align:center;color:#a85a7a">Bu sayaç, sevgimin ne kadar uzun süreceğini ölçemez. Çünkü cevabı sonsuz. ♾️</p>
+      <div class="counter">
+        <div class="count-box"><b id="days">∞</b><small>Gün</small></div>
+        <div class="count-box"><b id="hours">∞</b><small>Saat</small></div>
+        <div class="count-box"><b id="mins">∞</b><small>Dakika</small></div>
+        <div class="count-box"><b id="secs">∞</b><small>Saniye</small></div>
+      </div>
+      <p style="text-align:center;color:#d5427d;margin-top:15px;font-weight:600">♥ Ve sonsuza kadar ♥</p>
+    </section>
+
+  </main>
+</div>
+
+<footer>© 2026 | Efe bususunun kalbinden Duru bususuya  özel hazırlanmıştır. 🎀💗</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const toastEl=document.getElementById('toast');
+let toastTimer;
+function toast(text){
+  toastEl.textContent=text;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>toastEl.classList.remove('show'),3200);
+}
+function go(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});
+}
+function forgive(){
+  toast('🥹💗 Teşekkür ederim Busuşum... Seni çok seviyorum. — Efe');
+  for(let i=0;i<18;i++){
+    const h=document.createElement('div');
+    h.textContent=['💗','💕','🎀','🌸'][Math.floor(Math.random()*4)];
+    h.style.position='fixed';h.style.left=(20+Math.random()*60)+'vw';h.style.top='55vh';
+    h.style.fontSize=(18+Math.random()*20)+'px';h.style.zIndex=30;h.style.pointerEvents='none';
+    document.body.appendChild(h);
+    h.animate([{transform:'translateY(0) scale(.5)',opacity:1},{transform:`translate(${(Math.random()-.5)*220}px,-${180+Math.random()*260}px) scale(1.4)`,opacity:0}],{duration:1600,easing:'ease-out'});
+    setTimeout(()=>h.remove(),1650);
+  }
+}
+function notYet(){
+  const b=document.getElementById('noBtn');
+  const x=(Math.random()*180)-90,y=(Math.random()*90)-45;
+  b.style.transform=`translate(${x}px,${y}px)`;
+  toast('🥺 Tamam... acelem yok. Seni beklerim Busuşum.');
+}
+function memory(name){toast('💗 '+name+' — Bu anı kalbimde saklı.');}
+
+/* Tarayıcı otomatik müzik çalmayı engelleyebildiği için müzik kullanıcı tıklayınca başlar. */
+let audioCtx=null,playing=false,timer=null,noteIndex=0;
+const notes=[261.63,293.66,329.63,392,329.63,293.66,261.63,196,220,261.63,293.66,329.63,392,329.63,293.66,261.63];
+function playNote(freq,duration=.55){
+  if(!audioCtx)return;
+  const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+  osc.type='sine';osc.frequency.value=freq;
+  gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(.12,audioCtx.currentTime+.03);
+  gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+duration);
+  osc.connect(gain);gain.connect(audioCtx.destination);
+  osc.start();osc.stop(audioCtx.currentTime+duration+.03);
+}
+function toggleMusic(){
+  if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==='suspended')audioCtx.resume();
+  playing=!playing;
+  document.getElementById('playBtn').textContent=playing?'Ⅱ':'▶';
+  if(playing)musicLoop();else clearTimeout(timer);
+}
+function musicLoop(){
+  if(!playing)return;
+  playNote(notes[noteIndex%notes.length],.65);
+  noteIndex++;
+  document.getElementById('progress').style.width=(20+(noteIndex%16)/16*70)+'%';
+  timer=setTimeout(musicLoop,520);
+}
+</script>
+</body>
+</html>
